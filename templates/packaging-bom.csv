@@ -1,0 +1,4 @@
+sku,product_name,component,material,state,weight_per_unit,weight_unit,units_sold,recycled_content_pct,supplier,evidence,estimate_method
+EXAMPLE-001,Example shampoo 300ml,Bottle,HDPE bottle,CA,32,g,12000,25,Example Plastics Co,spec-sheet-2026.pdf,
+EXAMPLE-001,Example shampoo 300ml,Cap,PP cap,CA,4,g,12000,,Example Plastics Co,spec-sheet-2026.pdf,
+EXAMPLE-001,Example shampoo 300ml,Shipping carton,Corrugated cardboard,CA,180,g,12000,80,Example Box Co,invoice-spec.pdf,allocated per unit from case pack
